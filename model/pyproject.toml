@@ -8,6 +8,7 @@ dependencies = [
     "numpy>=2.5.2",
     "onnx>=1.22.0",
     "onnxruntime>=1.29.0",
+    "onnxscript>=0.7.1",
     "pillow>=12.3.0",
     "torch>=2.13.0",
     "torchaudio>=2.11.0",

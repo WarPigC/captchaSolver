@@ -34,7 +34,8 @@ def export_and_quantize():
         do_constant_folding=True,
         input_names=['input'],
         output_names=['output'],
-        dynamic_axes=dynamic_axes
+        dynamic_axes=dynamic_axes,
+        dynamo=False
     )
     print("ONNX export complete.")
     
